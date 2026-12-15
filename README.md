@@ -206,5 +206,3 @@ Values are shown as `TBD` in the design files because they were not recorded. Fi
 - **Diode drop:** `D4` / `D5` reduce the output voltage slightly (about 0.7 V for a silicon diode, less for a Schottky).
 
 ---
-
-> **Image links:** the paths are relative (`result/...`), so they work automatically on GitHub as long as the folder name and file names match exactly (GitHub is case-sensitive).
