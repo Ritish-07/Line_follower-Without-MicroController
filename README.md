@@ -26,19 +26,19 @@ A two-channel **optical line detector** built only from analog parts: LDR sensor
 All images are stored in the [`result/`](result/) folder of this repository.
 
 ### 1.1 Schematic
-[![Schematic](result/schematic.png)](result/schematic.png)
+[![Schematic](Result/Schematic.png)](Result/Schematic.png)
 
 ### 1.2 PCB: front copper (F.Cu)
-[![PCB front copper](result/pcb_front_copper.png)](result/pcb_front_copper.png)
+[![PCB front copper](Result/F.CU.png)](Result/F.CU.png)
 
 ### 1.3 PCB: back copper (B.Cu)
-[![PCB back copper](result/pcb_back_copper.png)](result/pcb_back_copper.png)
+[![PCB back copper](Result/B.CU.png)](Result/B.CU.png)
 
 ### 1.4 PCB: 3D view, front
-[![PCB 3D front](result/pcb_3d_front.png)](result/pcb_3d_front.png)
+[![PCB 3D front](Result/Front.png)](Result/Front.png)
 
 ### 1.5 PCB: 3D view, back
-[![PCB 3D back](result/pcb_3d_back.png)](result/pcb_3d_back.png)
+[![PCB 3D back](Result/Back.png)](Result/Back.png)
 
 > The back side carries the **sensing parts** (illumination LEDs and LDRs) so they face the floor. Everything else is on the front.
 
