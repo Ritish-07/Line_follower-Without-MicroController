@@ -17,7 +17,6 @@ A two-channel **optical line detector** built only from analog parts: LDR sensor
 6. [PCB details](#6-pcb-details)
 7. [Setup and calibration](#7-setup-and-calibration)
 8. [Design notes and things to verify](#8-design-notes-and-things-to-verify)
-9. [Repository structure](#9-repository-structure)
 
 ---
 
@@ -207,22 +206,5 @@ Values are shown as `TBD` in the design files because they were not recorded. Fi
 - **Diode drop:** `D4` / `D5` reduce the output voltage slightly (about 0.7 V for a silicon diode, less for a Schottky).
 
 ---
-
-## 9. Repository structure
-
-```text
-.
-├── README.md
-├── Line_follower/
-│   ├── LineDetector.kicad_pro     # KiCad project
-│   ├── LineDetector.kicad_sch     # Schematic
-│   └── LineDetector.kicad_pcb     # PCB layout
-└── result/
-    ├── schematic.png
-    ├── pcb_front_copper.png
-    ├── pcb_back_copper.png
-    ├── pcb_3d_front.png
-    └── pcb_3d_back.png
-```
 
 > **Image links:** the paths are relative (`result/...`), so they work automatically on GitHub as long as the folder name and file names match exactly (GitHub is case-sensitive).
